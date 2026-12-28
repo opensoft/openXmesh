@@ -21,7 +21,7 @@ leg_role: spec
 source_repository: opensoft/openXmesh-spec
 submodule_path: "spec"
 
-commit: "554ae203e24e6b841c597f583d310bc3044c779b"
+commit: "3e3a996aa974969495eb7699631e169748c44790"
 revision_kind: commit
 
 digest_algorithm: sha256
@@ -36,7 +36,7 @@ digest_algorithm: sha256
 # <oid>`, so a leg's own pin moving is drift too.
 digest_definition: sorted-ls-tree-r-v1
 digests:
-  tree_sha256: "3073581c2a5708d23e141e56efe8dd7fbf1a43f2d6fbf623b05d783a31d8fba4"
+  tree_sha256: "23d415d664aad3f6d033f7c0966d0ce622693c91222cda973484a82bd6c24177"
 
 verify_pin: scripts/validate-pins.py
 resync_runbook: "README.md#the-lockstep-invariant"

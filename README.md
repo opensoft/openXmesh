@@ -9,6 +9,22 @@ Scaffolded from [opensoft/openRepoShape](https://github.com/opensoft/openRepoSha
 at `472b3914883bd11bbff3a3ff3efa3125e36191e8`. Elected by Brett Heap on 2026-12-27, against
 `openxFactory docs/project-repo-schema.md`.
 
+## Local routing
+
+The [routing feature](spec/specs/001-mesh-routing/spec.md) delivers
+versioned references through host-supplied receivers and returns
+field-filtered evidence. The package uses the public pilot profiles
+and retains no runtime dependency on openXfactory or another component.
+The host authenticates callers and owns any effects. Decision packets
+stay parked.
+
+After the recursive checkout below, run `make validate` and follow the
+[wheel installation and usage instructions](code/README.md) with Python
+3.12. Try `openxmesh --example` to read the state of a synthetic item.
+The assembly workflow installs the selected wheel and runs its tests
+outside the checkout. See [source provenance](code/provenance.json)
+for exact origins. These offline results authorize no live operation.
+
 ## Get started
 
 ```sh
